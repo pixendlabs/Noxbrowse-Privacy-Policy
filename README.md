@@ -1,7 +1,7 @@
 Noxbrowse Privacy Policy
 ========================
 
-Last updated: November 5, 2026
+Last updated: December 11, 2026
 
 Noxbrowse ("the Application", "We", "Us") is a Safari extension for iPhone, iPad and Mac that shows websites in a dark appearance. This Privacy Policy explains what information the Application handles and what it does not. In short: **websites are darkened on your device, we do not collect your browsing, and we do not require an account.**
 
@@ -24,26 +24,34 @@ Feedback
 
 If you choose to send feedback from inside the Application, the following is stored in **Google Firebase (Cloud Firestore)** so we can read it: your message, the category and the website hostname you choose to add, an anonymous install identifier, the app and system version, the device model, the language and whether Pro is unlocked. Firebase Authentication creates an anonymous identifier for this and Firebase App Check confirms the request comes from the genuine Application. Nothing is sent unless you press Send.
 
-No analytics, no advertising
-----------------------------
+Anonymous usage statistics
+--------------------------
 
-Noxbrowse contains no analytics, crash reporting or advertising SDK. It does not use the advertising identifier (IDFA) and does not track you across other companies' apps or websites.
+To understand how the Application is used and improve it, the Noxbrowse app (not the Safari extension) sends anonymous usage events to **Google Analytics for Firebase** and **Mixpanel**. Events describe actions inside the app, for example: finishing the introduction, whether the Safari extension is turned on, a change of mode, theme or schedule, the number of saved website rules (as a range), opening the Pro screen, the result of a purchase or restore, and opening or sending feedback (only the message length as a range, never its text). Each event comes with a random app-scoped identifier, the app and system version, the device type, the language and whether Pro is unlocked. Google Analytics estimates an approximate region (such as the country) from the IP address; Mixpanel's IP-based location is turned off.
+
+Usage events **never include websites**: no hostnames, page addresses, page content, website rules or anything you type. They are not linked to your identity.
+
+No advertising, no tracking
+---------------------------
+
+Noxbrowse contains no advertising or crash reporting SDK. It does not use the advertising identifier (IDFA), turns off advertising features in Google Analytics, and does not track you across other companies' apps or websites.
 
 These providers process data on our behalf under their own privacy terms:
 
 -   RevenueCat: https://www.revenuecat.com/privacy
--   Google (Firebase): https://policies.google.com/privacy
+-   Google (Firebase, Google Analytics for Firebase): https://policies.google.com/privacy
+-   Mixpanel: https://mixpanel.com/legal/privacy-policy
 -   Apple: https://www.apple.com/legal/privacy/
 
 What we do not collect
 ----------------------
 
-We do not ask for your name, e-mail address, phone number, contacts, location, photos or any account. We do not sell your data and we do not use it for advertising.
+We do not ask for your name, e-mail address, phone number, contacts, precise location, photos or any account. We do not sell your data and we do not use it for advertising.
 
 Retention
 ---------
 
-Feedback messages are kept as long as they are useful for improving the Application. Purchase records are retained by RevenueCat and Apple under their policies. Information stored on your device is removed when you delete the Application. To request deletion of data associated with your anonymous identifier, contact us at the address below.
+Feedback messages are kept as long as they are useful for improving the Application. Usage statistics are kept by Google Analytics and Mixpanel under their retention settings. Purchase records are retained by RevenueCat and Apple under their policies. Information stored on your device is removed when you delete the Application. To request deletion of data associated with your anonymous identifier, contact us at the address below.
 
 Security
 --------
