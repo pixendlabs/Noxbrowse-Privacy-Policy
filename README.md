@@ -1,7 +1,7 @@
 Noxbrowse Privacy Policy
 ========================
 
-Last updated: December 11, 2026
+Last updated: December 18, 2026
 
 Noxbrowse ("the Application", "We", "Us") is a Safari extension for iPhone, iPad and Mac that shows websites in a dark appearance. This Privacy Policy explains what information the Application handles and what it does not. In short: **websites are darkened on your device, we do not collect your browsing, and we do not require an account.**
 
@@ -31,15 +31,20 @@ To understand how the Application is used and improve it, the Noxbrowse app (not
 
 Usage events **never include websites**: no hostnames, page addresses, page content, website rules or anything you type. They are not linked to your identity.
 
+Crash reports
+-------------
+
+If the Noxbrowse app (not the Safari extension) crashes, **Firebase Crashlytics** sends a crash report so we can find and fix the problem. A report contains the technical state of the app at the moment of the crash (such as the stack trace), the app and system version, the device model and a random Crashlytics installation identifier. Crash reports **never include websites**, website rules or anything you type, and they are not linked to your identity.
+
 No advertising, no tracking
 ---------------------------
 
-Noxbrowse contains no advertising or crash reporting SDK. It does not use the advertising identifier (IDFA), turns off advertising features in Google Analytics, and does not track you across other companies' apps or websites.
+Noxbrowse contains no advertising SDK. It does not use the advertising identifier (IDFA), turns off advertising features in Google Analytics, and does not track you across other companies' apps or websites.
 
 These providers process data on our behalf under their own privacy terms:
 
 -   RevenueCat: https://www.revenuecat.com/privacy
--   Google (Firebase, Google Analytics for Firebase): https://policies.google.com/privacy
+-   Google (Firebase, Google Analytics for Firebase, Firebase Crashlytics): https://policies.google.com/privacy
 -   Mixpanel: https://mixpanel.com/legal/privacy-policy
 -   Apple: https://www.apple.com/legal/privacy/
 
@@ -51,7 +56,7 @@ We do not ask for your name, e-mail address, phone number, contacts, precise loc
 Retention
 ---------
 
-Feedback messages are kept as long as they are useful for improving the Application. Usage statistics are kept by Google Analytics and Mixpanel under their retention settings. Purchase records are retained by RevenueCat and Apple under their policies. Information stored on your device is removed when you delete the Application. To request deletion of data associated with your anonymous identifier, contact us at the address below.
+Feedback messages are kept as long as they are useful for improving the Application. Usage statistics are kept by Google Analytics and Mixpanel under their retention settings; crash reports are kept by Firebase Crashlytics for up to 90 days. Purchase records are retained by RevenueCat and Apple under their policies. Information stored on your device is removed when you delete the Application. To request deletion of data associated with your anonymous identifier, contact us at the address below.
 
 Security
 --------
